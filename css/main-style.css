@@ -1,0 +1,94 @@
+/* Reset Document */
+* {
+   background-color: #555555;
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+}
+/* End of Reset Document */
+
+/* Div Header */
+.div-header h1 {
+   font-weight: bold;
+   letter-spacing: 2px;
+   margin: 0;
+   text-align: center;
+   padding-top: 12px;
+   text-shadow: 3px 3px 3px #222222;
+}
+
+.div-header h1:hover {
+   cursor: pointer;
+   text-decoration: underline;
+   text-transform: capitalize;
+}
+/* End of Div Header */
+
+/* Main */
+.main-container {
+   padding: 35px;
+}
+/* End of Main */
+
+form {
+   margin: 0 auto;
+   margin-left: 19rem;
+   width: 60%; 
+}
+
+form input[type="text"],
+input[type="email"],
+input[type="tel"] {
+   margin-bottom: 10px;
+   padding: 8px;
+   width: 80%;
+}
+
+form label {
+   font-size: 20px;
+   font-weight: bold;
+   margin-top: 10px;
+}
+
+form input::placeholder {
+   font-weight: 500;
+}
+
+button[type="submit"] {
+   background-color: #009900;
+}
+form button {
+   border: 2px solid #333333;
+   box-shadow: 5px 5px 4px #333333;
+   color: #222222;
+   display: inline-block;
+   font-size: 20px;
+   font-weight: bold;
+   justify-content: space-between;
+   letter-spacing: 2px;
+   margin-top: 10px;
+   padding: 5px;
+   width: 35%;
+}
+
+form button:hover {
+   text-decoration: underline;
+   text-shadow: 3px 3px 3px #222222;
+   text-transform: capitalize;
+}
+
+form #reset-btn {
+   background-color: #FF3333;
+   margin-left: 9%;
+}
+
+/* Div Footer */
+.div-footer {
+   bottom: 2px;
+   font-size: 18px;
+   font-weight: 600;
+   padding: 10rem;
+   text-align: center;
+   text-decoration: underline;
+}
+/* End of Div Footer */
